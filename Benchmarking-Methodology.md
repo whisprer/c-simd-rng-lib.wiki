@@ -1173,8 +1173,8 @@ Primary Test System (Reference Results)
 <tr valign="top" bgcolor="#FFFFFF"><td width="300"><small>&nbsp;</small></td><td valign="center"><small><font color="#0000A0">&nbsp;</font></small></td></tr>
 </table></td></tr>
 </font></body></html>
-
-
+</div></script></body>
+<div>
 Software Environment
 Compiler Configuration
 bash# GCC Build Configuration
@@ -1554,4 +1554,4 @@ WyRand Batch:              1250-1350 M ops/sec
 AVX2 Speedup Factor:       4.0-5.0x
 Results within ±10% of these values indicate successful reproduction on similar hardware.
 
-This methodology ensures that every performance claim in the Universal RNG documentation is scientifically rigorous, reproducible, and statistically sound.
+This methodology ensures that every performance claim in the Universal RNG documentation is scientifically rigorous, reproducible, and statistically sound.</div>
