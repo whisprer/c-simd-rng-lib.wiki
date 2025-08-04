@@ -2,7 +2,18 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Universal RNG C++ Library</h1>
 <h2>Overview</h2>
-<p>The Universal RNG Library is a high-performance, SIMD-optimized random number generator collection designed for applications requiring exceptional speed and flexibility across multiple bit widths. Built with AVX2 optimizations and scalable architecture, it provides both single-value generation and high-throughput batch processing capabilities.</p>
+<p>
+🎯 What Makes This Wiki Special:
+
+Performance-focused: Every page emphasizes your 4.6x speedups and optimization opportunities
+Data-driven: Based on your actual benchmark results and performance analysis
+Practical: Full working code examples, not placeholders
+Comprehensive: Covers everything from "Hello World" to advanced multi-threaded patterns
+Future-looking: Clear roadmap addressing the single-mode performance gap and AVX-512 plans
+
+The documentation tells a compelling story about a serious performance engineering project with clear technical depth, practical value, and ambitious but achievable goals. Users can jump in at any level - from quick start to advanced optimization techniques.
+
+The Universal RNG Library is a high-performance, SIMD-optimized random number generator collection designed for applications requiring exceptional speed and flexibility across multiple bit widths. Built with AVX2 optimizations and scalable architecture, it provides both single-value generation and high-throughput batch processing capabilities.</p>
 <h2>🚀 Key Features</h2>
 <ul>
 <li><strong>Multi-bit width support</strong>: 16, 32, 64, 128, 256, 512, and 1024-bit generators</li>
