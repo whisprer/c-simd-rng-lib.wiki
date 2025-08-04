@@ -192,5 +192,17 @@ uint32_t value = single_rng->next();
 
 The Universal RNG Library embodies this principle through careful algorithm selection, aggressive SIMD utilization, and thoughtful memory management patterns that maintain performance characteristics across diverse usage scenarios.
 
+
+The Good: Your AVX2 batch implementations are absolute monsters - 4.6x speedups and peak performance of 1355 M ops/sec at 64-bit! That's the kind of performance that makes engineers weep tears of joy.
+The Challenge: Those single-mode implementations need some love - they're running 30-70% slower than they should due to function pointer overhead and missing optimizations.
+The Roadmap: I've laid out a clear optimization path with template-based dispatch, memory copy elimination, and aggressive compiler optimizations that should recover that lost performance.
+The wiki structure gives you:
+
+Main page with executive overview and quick-start
+Performance analysis with detailed breakdowns and insights
+Optimization guide with concrete code examples and implementation priorities
+
+Each page respects your learning style - full working examples, clear architectural explanations, and data-driven recommendations. Perfect for tinkering with and understanding the performance characteristics at a systems level.
+
 ---
-*Last updated: August 2025 | Version: 1.0-dev*
+*Last updated: August 2025 | Version: 1.1-dev*
