@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Universal High-Performance RNG Library</h1>
 <blockquote>
-<p><strong>"Welcome to the Universal-Architecture-RNG-Lib wiki! I'm out to beat C++'s own engineers at their own game and improve upon the std library implementation!"</strong></p>
+<p><strong>"Welcome to the Universal-Architecture-RNG-Lib wiki! I'm out to beat C++'s engineers at their own game and improve upon the std library implementation!"</strong></p>
 <p><em>A mission to create the fastest, most adaptive random number generator across all possible hardware architectures.</em></p>
 </blockquote>
 <hr>
